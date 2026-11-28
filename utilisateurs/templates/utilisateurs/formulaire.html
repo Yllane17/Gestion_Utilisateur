@@ -1,0 +1,8 @@
+{% extends "utilisateurs/base.html" %} {% block contenu %}
+<h2>{{ titre }} un utilisateur</h2>
+<form method="post">
+  {% csrf_token %} {{ form.as_p }}
+  <button type="submit">Enregistrer</button>
+  <a href="{% url 'accueil' %}"><button class="cancel">Annuler</button></a>
+</form>
+{% endblock %}

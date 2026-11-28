@@ -1,0 +1,7 @@
+{% extends "utilisateurs/base.html" %}
+{% block contenu %}
+<h2>Fiche utilisateur</h2>
+<p>Nom : {{ u.nom }}</p>
+<p>Email : {{ u.email }}</p>
+<a href="{% url 'accueil' %}"><button>Retour</button></a>
+{% endblock %}

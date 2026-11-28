@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fa;
+  color: #17324d;
+  font-weight: bold;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background: #17324d;
+  color: white;
+  padding: 16px 24px;
+  text-align: center;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 24px;
+  background: transparent;
+}
+
+.card {
+  background: rgb(207, 232, 245);
+  padding: 24px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ffffff;
+  text-align: left;
+}
+th {
+  background: #e5eef5;
+}
+a {
+  color: #17648a;
+  text-decoration: none;
+}
+.bouton,
+button {
+  display: inline-block;
+  background: #17648a;
+  color: white;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bolder;
+}
+.bouton:hover {
+  background: #081c2f;
+  transition: all ease-in-out 1000ms;
+}
+input {
+  padding: 8px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+.errorlist {
+  color: #a00000;
+}
+.view {
+  background: green;
+  color: white;
+  font-weight: bolder;
+}
+.view:hover {
+  background: rgb(5, 45, 5);
+  transition: all ease-in-out 1000ms;
+}
+.mod {
+  background: yellow;
+  color: black;
+  font-weight: bolder;
+}
+.mod:hover {
+  background: rgb(61, 61, 6);
+  transition: all ease-in-out 1000ms;
+  color: white;
+}
+.supp {
+  background: red;
+  color: white;
+  font-weight: bolder;
+}
+.supp:hover {
+  background: rgb(54, 3, 3);
+  transition: all ease-in-out 1000ms;
+}
+.cancel {
+  background: white;
+  color: #17648a;
+}
+footer {
+  background: #17324d;
+  color: white;
+  padding: 16px 24px;
+  text-align: center;
+  margin-top: auto;
+}

@@ -1,0 +1,10 @@
+{% extends "utilisateurs/base.html" %}
+{% block contenu %}
+<h2>Confirmer la suppression</h2>
+<p>Supprimer {{ u.nom }} ({{ u.email }}) ?</p>
+<form method="post">
+{% csrf_token %}
+<button type="submit">Confirmer</button>
+<a href="{% url 'accueil' %}">Annuler</a>
+</form>
+{% endblock %}
